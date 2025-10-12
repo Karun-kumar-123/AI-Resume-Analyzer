@@ -54,4 +54,3 @@ if st.button("Analyze") and resume_file and jd_text:
     ax.set_title("Resume Match Overview")
 
     st.pyplot(fig)
-
